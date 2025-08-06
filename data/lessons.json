@@ -1,0 +1,62 @@
+[
+  {
+    "chapter_title": "Chapter 1: Python Basics",
+    "questions": [
+      {
+        "title": "Intro to Python Variables",
+        "type": "single_choice",
+        "instruction": "Which of the following is a valid Python variable name?",
+        "choices": [
+          "2nd_variable",
+          "my variable",
+          "variable_name",
+          "variable-name"
+        ],
+        "answer": "variable_name"
+      },
+      {
+        "title": "Python Variable Rules",
+        "type": "multi_choice",
+        "instruction": "Select all valid rules for Python variable naming.",
+        "choices": [
+          "Must begin with a letter or underscore",
+          "Can contain spaces",
+          "Can use letters, numbers, and underscores",
+          "Must be uppercase"
+        ],
+        "answer": [
+          "Must begin with a letter or underscore",
+          "Can use letters, numbers, and underscores"
+        ]
+      },
+      {
+        "title": "Printing Output",
+        "type": "code_input",
+        "instruction": "Write a Python statement to print 'Hello, Byte Gym!'",
+        "answer": "print('Hello, Byte Gym!')"
+      },
+      {
+        "title": "Function Structure",
+        "type": "drag_drop",
+        "instruction": "Arrange the steps to define and call a Python function.",
+        "choices": [
+          "Define the function with def",
+          "Add the function body",
+          "Call the function"
+        ],
+        "answer": [
+          "Define the function with def",
+          "Add the function body",
+          "Call the function"
+        ]
+      },
+      {
+        "title": "Fill in the Keyword",
+        "type": "fill_blank",
+        "instruction": "Fill in the missing Python keyword to define a function.",
+        "template": "___ greet():",
+        "answer": "def"
+      }
+    ]
+  }
+]
